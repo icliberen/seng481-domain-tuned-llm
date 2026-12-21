@@ -1,0 +1,24 @@
+# Large model weights, checkpoints, and Drive archives (exceed GitHub 100 MB limit)
+drive dosyaları/
+osmanli_lora_adapter*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+
+# Local course submissions, presentation files, and personal notes
+PROJECT_REPORT.md
+PROJECT_REPORT.docx
+PROJECT_REPORT.pdf
+SENG481_Ottoman_LLM_Presentation.pptx
+SUNUM_NOTLARI_VE_SORULAR.md
+ödev açıklama ve istenenler.md
+project_topics (1).pdf
+
+# Python / Jupyter / OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
